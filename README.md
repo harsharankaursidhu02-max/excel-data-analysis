@@ -9,3 +9,7 @@ This project demonstrates an end-to-end data analysis workflow in **Microsoft Ex
 * **Data Cleaning & Structuring:** Standardized formats, removed duplicates, handled missing values, and converted raw records into dynamic **Excel Tables**.
 * **Exploratory Data Analysis:** Built multi-dimensional **PivotTables** alongside lookup and conditional aggregation formulas (`VLOOKUP`/`XLOOKUP`, `SUMIFS`, `COUNTIFS`) to uncover key performance metrics and trends.
 * **Interactive Dashboard:** Designed a visual reporting dashboard combining **PivotCharts**, KPI cards, **Conditional Formatting**, and interactive **Slicers** connected across multiple PivotTables for real-time filtering.
+## Dashboard Preview
+![Dashboard View 1](<dashboard 1.png>)
+
+![Dashboard View 2](<dashboard 2.png>)
